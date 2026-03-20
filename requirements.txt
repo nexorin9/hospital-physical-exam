@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+plotly
+openai
+anthropic
+python-dotenv
+pytest
